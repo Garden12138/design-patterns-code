@@ -8,7 +8,7 @@ public class Client {
 
     public static void main(String[] args) {
         ProductOneFactory productOneFactory = new ProductOneFactory();
-        AbstractProduct productOne = productOneFactory.makeProduct("AssemblyOne");
+        AbstractProduct productOne = productOneFactory.makeProduct();
         productOne.introduce();
     }
 

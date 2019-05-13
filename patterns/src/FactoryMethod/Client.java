@@ -10,10 +10,10 @@ public class Client {
 
          //展示产品1
         AbstractProductFactory productOneFactory = new ProductOneFactory();
-        productOneFactory.showProduct("AssemblyOne");
+        productOneFactory.showProduct();
         //展示产品2
         AbstractProductFactory productTwoFactory = new ProductTwoFactory();
-        productTwoFactory.showProduct("AssemblyTwo");
+        productTwoFactory.showProduct();
     }
 
 }

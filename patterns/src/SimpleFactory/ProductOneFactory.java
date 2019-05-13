@@ -6,12 +6,9 @@ package SimpleFactory;
  */
 public class ProductOneFactory {
 
-    public AbstractProduct makeProduct(String assembly){
-        //产品1下的一个产品，其他产品AssemblyTwo,以此类推
-        if ("AssemblyOne".equals(assembly)){
-            return new ProductOne();
-        }
-        return null;
+    public AbstractProduct makeProduct(){
+        //此处可逻辑条件化创建对象
+        return new ProductOne();
     }
 
 }

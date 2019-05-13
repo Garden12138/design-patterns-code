@@ -8,18 +8,16 @@ public abstract class AbstractProductFactory {
 
     /**
      * 生产相应品牌的产品
-     * @param assembly
      * @return
      */
-    abstract AbstractProduct makeProduct(String assembly);
+    abstract AbstractProduct makeProduct();
 
     /**
      * 展示产品
-     * @param assembly
      * PS:不同品牌的通用逻辑
      */
-    public void showProduct(String assembly){
-        AbstractProduct abstractProduct = this.makeProduct(assembly);
+    public void showProduct(){
+        AbstractProduct abstractProduct = this.makeProduct();
         abstractProduct.introduce();
     }
 
