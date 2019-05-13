@@ -1,7 +1,7 @@
 package FactoryMethod;
 
 /**
- * 客户端
+ * 工厂方法模式客户端
  * Created by Garden on 2019/5/13.
  */
 public class Client {
